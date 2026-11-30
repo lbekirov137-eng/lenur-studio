@@ -1,0 +1,1 @@
+export async function toggleShellFullscreen(shell,doc){if(doc.fullscreenElement){if(!doc.exitFullscreen)throw Error("Fullscreen exit unavailable");return doc.exitFullscreen();}if(!shell?.requestFullscreen)throw Error("Fullscreen unavailable");return shell.requestFullscreen();}
